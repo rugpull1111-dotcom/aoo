@@ -1,0 +1,5 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{background:#f9fafb;color:#111827}.container{max-width:72rem;margin:0 auto;padding:2rem}
+.card{background:#fff;border-radius:1rem;box-shadow:0 10px 20px rgba(0,0,0,.06);padding:1.25rem}
+.btn{display:inline-flex;gap:.5rem;align-items:center;padding:.5rem 1rem;border-radius:.75rem;background:#000;color:#fff}
+table{border-spacing:0 .5rem} th,td{font-size:.9rem} th{text-align:left;color:#6b7280} tr{background:#fff}
